@@ -1,4 +1,4 @@
 # cpu8 Verification & Synthesis Log
-- RTL sim (iverilog): PASS (halted=1, dmem[0x10]=15)
+- RTL sim (iverilog, includes SUB/JZ/JMP/rollover): PASS (halted=1, dmem[0x10]=15, dmem[0x11]=0x00)
 - Yosys 0.52 generic stat: 307 cells (18 FFs, 0 latches)
-- Gate-level sim (simlib.v): PASS (halted=1, dmem[0x10]=15)
+- Gate-level sim (simlib.v): PASS (halted=1, dmem[0x10]=15, dmem[0x11]=0x00)
