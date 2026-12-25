@@ -1,2 +1,10 @@
 sim/*.vvp
 sim/*.vcd
+docs/openlane2/final/gds/
+docs/openlane2/final/klayout_gds/
+docs/openlane2/final/mag/
+docs/openlane2/final/mag_gds/
+docs/openlane2/final/odb/
+docs/openlane2/final/def/
+docs/openlane2/final/spef/
+docs/openlane2/final/sdf/
